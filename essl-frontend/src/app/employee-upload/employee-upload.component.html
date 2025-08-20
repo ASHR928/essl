@@ -1,0 +1,81 @@
+<div class="container-fluid mt-4">
+    <div class="card">
+        <div class="card-header bg-primary text-white">
+            <h2>Employee Management - Bulk Upload</h2>
+        </div>
+        <div class="card-body">
+            <h3>Employee Management</h3><br>
+
+            <div class="row mb-3">
+              <div class="col-md-12 text-end">
+                <button mat-flat-button color="info" (click)="downloadTemplate()">
+                  <i class="bi bi-download"></i> Download Template
+                </button>
+              </div>
+            </div>
+
+            <file-upload 
+              [maxSize]="10" 
+              [allowedFileTypes]="['application/vnd.openxmlformats-officedocument.spreadsheetml.sheet', 'application/vnd.ms-excel']" 
+              (FilesDetails)="getData($event)">
+            </file-upload>
+
+            <div style="text-align: center;">
+              <button mat-flat-button color="primary" (click)="uploadFile()" [disabled]="isUploading">
+                <span *ngIf="isUploading" class="spinner-border spinner-border-sm me-1"></span>
+                <span>Upload File</span>
+              </button>
+            </div>
+
+            <div *ngIf="uploadResults && !uploadError" class="mt-4">
+              <div class="alert alert-success">
+                {{ uploadResults.message || 'Employee data uploaded successfully' }}
+              </div>
+              
+              <div class="row mb-3">
+                <div class="col-md-4">
+                  <mat-card>
+                    <mat-card-content class="text-center">
+                      <h3>New Records</h3>
+                      <h2 class="text-success">{{ getCreatedCount() }}</h2>
+                    </mat-card-content>
+                  </mat-card>
+                </div>
+                <div class="col-md-4">
+                  <mat-card>
+                    <mat-card-content class="text-center">
+                      <h3>Updated Records</h3>
+                      <h2 class="text-primary">{{ getUpdatedCount() }}</h2>
+                    </mat-card-content>
+                  </mat-card>
+                </div>
+                <div class="col-md-4">
+                  <mat-card>
+                    <mat-card-content class="text-center">
+                      <h3>Error Count</h3>
+                      <h2 class="text-danger">{{ getErrorCount() }}</h2>
+                    </mat-card-content>
+                  </mat-card>
+                </div>
+              </div>
+            </div>
+
+            <div *ngIf="uploadError" class="mt-4">
+              <div class="alert alert-danger">
+                {{ uploadError }}
+              </div>
+            </div>
+
+            <div class="mt-4">
+              <h3>Employee Data</h3><br>
+              <common-grid 
+                [rowData]="employeeData" 
+                [colDefs]="colDefs" 
+                [pagination]="true" 
+                [pageSize]="20" 
+                [allrows]="allrows">
+              </common-grid>
+            </div>
+        </div>
+    </div>
+</div>

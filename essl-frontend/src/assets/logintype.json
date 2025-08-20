@@ -1,0 +1,22 @@
+[
+    {
+        "loginType": 1,
+        "title": "Admin"
+    },
+    {
+        "loginType": 2,
+        "title": "HR"
+    },
+    {
+        "loginType": 3,
+        "title": "Employee"
+    },
+    {
+        "loginType": 4,
+        "title": "Team Leader"
+    },
+    {
+        "loginType": 5,
+        "title": "Manager"
+    }
+]

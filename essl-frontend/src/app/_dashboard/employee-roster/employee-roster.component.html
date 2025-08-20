@@ -1,0 +1,8 @@
+<div class="roster-header">
+  <h3>Employee Roster</h3>
+  <button mat-raised-button color="primary" class="swap-btn" (click)="openSwapRosterDialog()" *ngIf="isAdminUser">
+    <mat-icon>swap_horiz</mat-icon> Swap Roster
+  </button>
+</div>
+<common-grid [rowData]="rowData" [colDefs]="colDefs" [pagination]="true" [pageSize]="20" [allrows]="allrows" [showPopup]="true" [heightWidth]="{ height: '90%', width: '90%' }" (loadData)="loadData()"
+[setUserType]="3" [userType]="userType"></common-grid>

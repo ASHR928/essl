@@ -1,0 +1,54 @@
+<div class="swap-dialog-container">
+  <h2 mat-dialog-title>Swap Roster</h2>
+  
+  <mat-dialog-content>
+    <div *ngIf="isLoading" class="loading-indicator">
+      <mat-spinner diameter="40"></mat-spinner>
+    </div>
+
+    <div *ngIf="!isLoading">
+      <div class="employee-info">
+        <h3>Source Employee</h3>
+        <div class="employee-details" *ngIf="sourceEmployee">
+          <p><strong>ID:</strong> {{sourceEmployee.EmployeeCode}}</p>
+          <p><strong>Name:</strong> {{sourceEmployee.Emp_Name}}</p>
+          <p><strong>Weekly Off 1:</strong> {{sourceEmployee.Weekly_Off1}}</p>
+          <p><strong>Weekly Off 2:</strong> {{sourceEmployee.Weekly_Off2}}</p>
+        </div>
+      </div>
+
+      <mat-form-field appearance="fill" class="employee-select">
+        <mat-label>Select Employee to Swap With</mat-label>
+        <mat-select [(ngModel)]="selectedEmployeeId" (selectionChange)="onEmployeeSelected()">
+          <mat-option *ngFor="let emp of employeeList" [value]="emp.Emp_ID">
+            {{emp.EmployeeCode}} - {{emp.Emp_Name}}
+          </mat-option>
+        </mat-select>
+      </mat-form-field>
+
+      <div class="employee-info" *ngIf="targetEmployee">
+        <h3>Target Employee</h3>
+        <div class="employee-details">
+          <p><strong>ID:</strong> {{targetEmployee.EmployeeCode}}</p>
+          <p><strong>Name:</strong> {{targetEmployee.Emp_Name}}</p>
+          <p><strong>Weekly Off 1:</strong> {{targetEmployee.Weekly_Off1}}</p>
+          <p><strong>Weekly Off 2:</strong> {{targetEmployee.Weekly_Off2}}</p>
+        </div>
+      </div>
+
+      <div class="swap-description" *ngIf="sourceEmployee && targetEmployee">
+        <mat-divider></mat-divider>
+        <h4>After Swap:</h4>
+        <p>{{sourceEmployee.Emp_Name}} will have weekly offs on {{targetEmployee.Weekly_Off1}} and {{targetEmployee.Weekly_Off2}}</p>
+        <p>{{targetEmployee.Emp_Name}} will have weekly offs on {{sourceEmployee.Weekly_Off1}} and {{sourceEmployee.Weekly_Off2}}</p>
+      </div>
+    </div>
+  </mat-dialog-content>
+  
+  <mat-dialog-actions align="end">
+    <button mat-button (click)="cancel()">Cancel</button>
+    <button mat-raised-button color="primary" [disabled]="!selectedEmployeeId || isLoading" (click)="swapRosters()">
+      <mat-icon>swap_horiz</mat-icon> Swap Rosters
+    </button>
+  </mat-dialog-actions>
+</div>

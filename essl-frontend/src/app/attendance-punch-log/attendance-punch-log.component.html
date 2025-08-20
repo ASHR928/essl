@@ -1,0 +1,36 @@
+<div class="col-md-12 col-lg-12 col-sm-12-col-xm-12 row">
+    <div class="d-flex justify-content-between align-items-center mb-3">
+        <h3>Time & Attendance</h3>
+        <button mat-raised-button color="primary" *ngIf="buttonService.isButtonVisible.calendar" 
+                (click)="navigateToCalendar()">
+            <i class="fa fa-calendar mr-1"></i> View Full Calendar
+        </button>
+    </div>
+    
+    <div class="alert alert-info" *ngIf="rowData.length === 0">
+        <i class="fa fa-spinner fa-spin mr-2"></i> Loading attendance data...
+    </div>
+
+    <div class="alert alert-success mb-3" *ngIf="rowData.length > 0">
+        <i class="fa fa-info-circle mr-2"></i> Click on any employee row to view their attendance calendar
+    </div>
+    
+    <mat-form-field style="width: 100%;" class="mb-3">
+        <mat-label>Filter</mat-label>
+        <input style="width: 100%;" #filterValue (input)="onFilterChange(filterValue.value)" matInput 
+               placeholder="Enter 3 or more characters to filter" name="search">
+        <mat-icon matSuffix>search</mat-icon>
+    </mat-form-field>
+
+    <common-grid 
+        [rowData]="rowData" 
+        [colDefs]="colDefs" 
+        [pagination]="true" 
+        [pageSize]="20" 
+        [allrows]="allrows" 
+        [heightWidth]="{ height: '500px', width: '100%' }"
+        [redirectPage]="{ redirectFlag: false, redirect: ['/', 'dashboard', 'calendar'], queryParams: queryParams }"
+        (gridReady)="onGridReady($event)"
+        (rowClicked)="openPopup($event)">
+    </common-grid>
+</div>

@@ -1,0 +1,23 @@
+<h3>Employee List</h3><br>
+<common-grid [rowData]="rowData" [colDefs]="colDefs" [pagination]="true" [pageSize]="20" [allrows]="allrows" [heightWidth]="{ height: '90%', width: '90%' }"
+[redirectPage]="{ redirectFlag: true, redirect: ['/', 'dashboard', 'calender'], queryParams: queryParams }">
+
+<!-- <ng-template #actionButtons let-row>
+    <button
+      mat-button
+      color="primary"
+      *ngIf="row.Is_Active"
+      (click)="onDisable(row)"
+    >
+      Disable
+    </button>
+    <button
+      mat-button
+      color="accent"
+      *ngIf="!row.Is_Active"
+      (click)="onReactivate(row)"
+    >
+      Reactivate
+    </button>
+  </ng-template> -->
+</common-grid>

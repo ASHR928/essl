@@ -1,0 +1,270 @@
+[
+    {
+        "id": 1,
+        "loginType": "1",
+        "title": "Admin",
+        "name": "Dashboard",
+        "redirect": "admin",
+        "icon": "house-fill"
+    },
+    {
+        "id": 2,
+        "loginType": "1",
+        "title": "Admin",
+        "name": "Employee Data",
+        "redirect": "emplist",
+        "icon": "people-fill"
+    },
+    {
+        "id": 3,
+        "loginType": "1",
+        "title": "Admin",
+        "name": "HR Management",
+        "redirect": "emproster",
+        "icon": "person-workspace"
+    },
+    {
+        "id": 4,
+        "loginType": "1",
+        "title": "Admin",
+        "name": "Roster Management",
+        "redirect": "updateroster",
+        "icon": "calendar-week"
+    },
+    {
+        "id": 5,
+        "loginType": "1",
+        "title": "Admin",
+        "name": "Time & Attendance",
+        "redirect": "attpunchlog",
+        "icon": "calendar-check-fill"
+    },
+    {
+        "id": 6,
+        "loginType": "1",
+        "title": "Admin",
+        "name": "Administrator",
+        "redirect": "applog",
+        "icon": "person-circle"
+    },
+    {
+        "id": 7,
+        "loginType": "1",
+        "title": "Admin",
+        "name": "Add New User",
+        "redirect": "signup",
+        "icon": "person-plus-fill"
+    },
+    {
+        "id": 8,
+        "loginType": "1",
+        "title": "Admin",
+        "name": "Request Notification",
+        "redirect": "notifications",
+        "icon": "bell-fill"
+    },
+    {
+        "id": 9,
+        "loginType": "1",
+        "title": "Admin",
+        "name": "Roster Notification",
+        "redirect": "rosternotification",
+        "icon": "envelope-fill"
+    },
+    {
+        "id": 10,
+        "loginType": "1",
+        "title": "Admin",
+        "name": "Shift List",
+        "redirect": "shiftlist",
+        "icon": "list-task"
+    },
+    {
+        "id": 11,
+        "loginType": "1",
+        "title": "Admin",
+        "name": "Reports",
+        "redirect": "reports",
+        "icon": "file-earmark-text-fill"
+    },
+    {
+        "id": 12,
+        "loginType": "1",
+        "title": "Admin",
+        "name": "Change Password",
+        "redirect": "changePassword",
+        "icon": "key-fill"
+    },
+    {
+        "id": 13,
+        "loginType": "1",
+        "title": "Admin",
+        "name": "Password Security",
+        "redirect": "admin-password-reset",
+        "icon": "shield-lock-fill"
+    },
+    {
+        "id": 13,
+        "loginType": "1",
+        "title": "Admin",
+        "name": "Employee Management",
+        "redirect": "employee-upload",
+        "icon": "file-earmark-excel-fill"
+    },
+    {
+        "id": 1,
+        "loginType": "2",
+        "title": "Admin",
+        "name": "Dashboard",
+        "redirect": "admin",
+        "icon": "house-fill"
+    },
+    {
+        "id": 2,
+        "loginType": "2",
+        "title": "Admin",
+        "name": "Employee Data",
+        "redirect": "emplist",
+        "icon": "people-fill"
+    },
+    {
+        "id": 3,
+        "loginType": "2",
+        "title": "Admin",
+        "name": "HR Management",
+        "redirect": "emproster",
+        "icon": "person-workspace"
+    },
+    {
+        "id": 4,
+        "loginType": "2",
+        "title": "Admin",
+        "name": "Roaster Management",
+        "redirect": "updateroster",
+        "icon": "calendar-week"
+    },
+    {
+        "id": 5,
+        "loginType": "2",
+        "title": "Admin",
+        "name": "Time & Attendance",
+        "redirect": "attpunchlog",
+        "icon": "calendar-check-fill"
+    },
+    {
+        "id": 6,
+        "loginType": "2",
+        "title": "Admin",
+        "name": "Administrator",
+        "redirect": "applog",
+        "icon": "person-circle"
+    },
+    {
+        "id": 7,
+        "loginType": "2",
+        "title": "Admin",
+        "name": "Add New User",
+        "redirect": "signup",
+        "icon": "person-plus-fill"
+    },
+    {
+        "id": 8,
+        "loginType": "2",
+        "title": "Admin",
+        "name": "Change Password",
+        "redirect": "changePassword",
+        "icon": "key-fill"
+    },
+    {
+        "id": 9,
+        "loginType": "2",
+        "title": "Admin",
+        "name": "Employee Management",
+        "redirect": "employee-upload",
+        "icon": "file-earmark-excel-fill"
+    },
+    {
+        "id": 1,
+        "loginType": "3",
+        "title": "Admin",
+        "name": "Dashboard",
+        "redirect": "admin",
+        "icon": "house-fill"
+    },
+    {
+        "id": 2,
+        "loginType": "3",
+        "title": "Admin",
+        "name": "Employee Data",
+        "redirect": "emplist",
+        "icon": "people-fill"
+    },
+    {
+        "id": 3,
+        "loginType": "3",
+        "title": "Admin",
+        "name": "Employee Management",
+        "redirect": "employee-upload",
+        "icon": "file-earmark-excel-fill"
+    },
+    {
+        "id": 4,
+        "loginType": "3",
+        "title": "Admin",
+        "name": "Time & Attendance",
+        "redirect": "attpunchlog",
+        "icon": "calendar-check-fill"
+    },
+    {
+        "id": 5,
+        "loginType": "3",
+        "title": "Admin",
+        "name": "Dispute Request",
+        "redirect": "disputerequest",
+        "icon": "exclamation-triangle-fill"
+    },
+    {
+        "id": 6,
+        "loginType": "3",
+        "title": "Admin",
+        "name": "Request Notification",
+        "redirect": "notifications",
+        "icon": "bell-fill"
+    },
+    {
+        "id": 7,
+        "loginType": "3",
+        "title": "Admin",
+        "name": "Leave Request",
+        "redirect": "leaverequest",
+        "icon": "calendar-x"
+    },
+    {
+        "id": 8,
+        "loginType": "3",
+        "title": "Admin",
+        "name": "Dispute Status",
+        "redirect": "disputereqnotif",
+        "icon": "exclamation-triangle-fill"
+    },
+    {
+        "id": 9,
+        "loginType": "3",
+        "title": "Admin",
+        "name": "HR Management",
+        "redirect": "emproster",
+        "icon": "person-workspace"
+    },
+    {
+        "id": 10,   
+        "loginType": "3",
+        "title": "Admin",
+        "name": "Change Password",
+        "redirect": "changePassword",
+        "icon": "key-fill"
+    }
+   
+  
+    
+]
+ 

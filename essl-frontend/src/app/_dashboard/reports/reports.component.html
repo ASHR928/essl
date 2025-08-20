@@ -1,0 +1,62 @@
+<div class="col-md-12 col-lg-12 col-sm-12-col-xm-12 row">
+    <div class="filter-container" [formGroup]="filterForm" style="margin-bottom: 20px; padding: 15px; background-color: #f8f8f8; border-radius: 4px;">
+        <h3 style="margin-top: 0;">Advanced Filters</h3>
+        <div class="row" style="display: flex; flex-wrap: wrap; gap: 15px; align-items: flex-start;">
+            <!-- Date Range Filter -->
+            <div style="flex: 1; min-width: 200px;">
+                <mat-form-field style="width: 100%;">
+                    <mat-label>Start Date</mat-label>
+                    <input matInput [matDatepicker]="startPicker" formControlName="startDate" placeholder="MM/DD/YYYY">
+                    <mat-datepicker-toggle matSuffix [for]="startPicker"></mat-datepicker-toggle>
+                    <mat-datepicker #startPicker></mat-datepicker>
+                </mat-form-field>
+            </div>
+            
+            <div style="flex: 1; min-width: 200px;">
+                <mat-form-field style="width: 100%;">
+                    <mat-label>End Date</mat-label>
+                    <input matInput [matDatepicker]="endPicker" formControlName="endDate" placeholder="MM/DD/YYYY">
+                    <mat-datepicker-toggle matSuffix [for]="endPicker"></mat-datepicker-toggle>
+                    <mat-datepicker #endPicker></mat-datepicker>
+                </mat-form-field>
+            </div>
+            
+            <!-- Department Filter -->
+            <div style="flex: 1; min-width: 200px;">
+                <mat-form-field style="width: 100%;">
+                    <mat-label>Department</mat-label>
+                    <mat-select formControlName="department">
+                        <mat-option value="">All Departments</mat-option>
+                        <mat-option *ngFor="let dept of departments" [value]="dept">{{dept}}</mat-option>
+                    </mat-select>
+                </mat-form-field>
+            </div>
+            
+            <!-- Action Buttons -->
+            <div style="display: flex; gap: 10px; align-items: flex-end;">
+                <button mat-raised-button color="primary" (click)="applyAdvancedFilters()">Apply Filters</button>
+                <button mat-button (click)="resetFilters()">Reset</button>
+            </div>
+        </div>
+    </div>
+    
+    <div style="display: flex; justify-content: space-between; margin-bottom: 15px; width: 100%;">
+        <button mat-raised-button color="accent" (click)="downloadPDF()">Download PDF</button>
+        <mat-form-field style="width: 300px;">
+            <mat-label>Quick Search</mat-label>
+            <input #filterValue (input)="onFilterChange(filterValue.value)" matInput placeholder="Enter 3 or more chars to filter" name="search">
+            <button *ngIf="filterValue.value" matSuffix mat-icon-button aria-label="Clear" (click)="filterValue.value=''; clearFilter()">
+                <mat-icon>close</mat-icon>
+            </button>
+        </mat-form-field>
+    </div>
+    <div *ngIf="loading" class="loader-container">
+        <mat-progress-bar mode="buffer" [value]="progressValue" [bufferValue]="bufferValue"></mat-progress-bar>
+        <p>Loading data, please wait...</p>
+      </div>
+      
+    <ag-grid-angular [rowData]="rowData" [columnDefs]="colDefs" class="ag-theme-quartz" [pagination]="true" [paginationPageSize]="20"
+    (gridReady)="onGridReady($event)"
+    style="height: 670px;">
+    </ag-grid-angular>
+</div>

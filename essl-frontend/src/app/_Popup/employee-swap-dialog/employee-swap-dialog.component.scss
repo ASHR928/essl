@@ -1,0 +1,48 @@
+.swap-dialog-container {
+  min-width: 500px;
+  max-width: 800px;
+
+  .loading-indicator {
+    display: flex;
+    justify-content: center;
+    margin: 20px 0;
+  }
+
+  .employee-info {
+    margin: 20px 0;
+    
+    h3 {
+      margin-bottom: 10px;
+      color: #3f51b5;
+    }
+    
+    .employee-details {
+      padding: 15px;
+      background-color: #f5f5f5;
+      border-radius: 4px;
+      
+      p {
+        margin: 5px 0;
+      }
+    }
+  }
+
+  .employee-select {
+    width: 100%;
+    margin: 20px 0;
+  }
+
+  .swap-description {
+    margin-top: 20px;
+    padding-top: 10px;
+    
+    h4 {
+      margin: 10px 0;
+      color: #3f51b5;
+    }
+  }
+
+  mat-dialog-actions {
+    margin-top: 20px;
+  }
+}

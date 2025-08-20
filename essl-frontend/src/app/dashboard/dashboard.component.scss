@@ -1,0 +1,295 @@
+/* Modern Dashboard Styling */
+.sidenav-container {
+  height: 100%;
+  background-color: #f5f5f5;
+}
+
+/* Sidebar Styling */
+.sidenav {
+  width: 260px;
+  background-color: #ffffff;
+  color: #333333;
+  box-shadow: 2px 0 10px rgba(0, 0, 0, 0.1);
+  border-right: none;
+  transition: all 0.3s ease;
+}
+
+/* Header Bar */
+.bar-header {
+  height: 100%;
+  background-color: #1976d2;
+  margin-left: -16px;
+  padding: 0 16px;
+  display: flex;
+  align-items: center;
+}
+
+/* User Profile Section */
+.sidenav mat-toolbar {
+  background-color: #1976d2;
+  color: #ffffff;
+  height: 64px;
+  padding: 0 16px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* Navigation Links */
+.mat-nav-list {
+  padding-top: 12px;
+}
+
+.mat-nav-list a.menu-item {
+  height: 48px;
+  margin: 4px 8px;
+  border-radius: 8px;
+  color: #555555;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.mat-nav-list a.menu-item:hover {
+  background-color: rgba(25, 118, 210, 0.1);
+  color: #1976d2;
+  transform: translateX(3px);
+}
+
+.mat-nav-list a.menu-item .hover-effect {
+  position: absolute;
+  left: 0;
+  top: 0;
+  height: 100%;
+  width: 0;
+  background-color: rgba(25, 118, 210, 0.1);
+  transition: width 0.3s ease;
+}
+
+.mat-nav-list a.menu-item:hover .hover-effect {
+  width: 100%;
+}
+
+.mat-nav-list a.active-link {
+  background-color: rgba(25, 118, 210, 0.15);
+  color: #1976d2;
+  font-weight: 600;
+  border-left: 3px solid #1976d2;
+}
+
+/* Menu Icons */
+i {
+  font-size: 20px;
+  color: #666666;
+  margin-right: 12px;
+  transition: all 0.3s ease;
+  z-index: 1;
+}
+
+i:hover {
+  cursor: pointer;
+  color: #1976d2;
+}
+
+.active-link i {
+  color: #1976d2;
+  transform: scale(1.1);
+}
+
+/* Menu Text */
+span {
+  font-size: 14px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  z-index: 1;
+}
+
+.active-link span {
+  transform: translateX(3px);
+}
+
+/* Main Content Area */
+.content {
+  padding: 16px;
+  background-color: #f5f5f5;
+}
+
+/* Top Navigation Bar */
+.content mat-toolbar {
+  background-color: #ffffff;
+  color: #333333;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  margin-bottom: 16px;
+  padding: 0 8px;
+  position: relative;
+  height: 64px;
+}
+
+.toolbar-container {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  justify-content: flex-start;
+  position: relative;
+  height: 100%;
+}
+
+.menu-button-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+}
+
+.menu-button {
+  margin-right: 16px;
+  color: #555555;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 40px;
+  width: 40px;
+  padding: 0;
+}
+
+/* Fix for mat-icon alignment in buttons */
+.mat-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 24px;
+  width: 24px;
+  line-height: 24px;
+}
+
+/* App Header */
+.header_one {
+  width: 100%;
+  text-align: center;
+  color: #333333;
+  font-size: 18px;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+}
+
+/* Dropdown Menu */
+::ng-deep .mat-mdc-menu-content {
+  background-color: #ffffff !important;
+  border-radius: 8px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+  padding: 8px 0;
+}
+
+::ng-deep .mat-mdc-menu-item {
+  color: #555555;
+  font-weight: 500;
+  transition: background-color 0.2s ease;
+}
+
+::ng-deep .mat-mdc-menu-item:hover {
+  background-color: rgba(25, 118, 210, 0.1);
+  color: #1976d2;
+}
+
+/* User Avatar */
+.img {
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  object-fit: cover;
+  cursor: pointer;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+  border: 2px solid #ffffff;
+}
+
+/* Settings Link */
+.settings {
+  text-decoration: none !important;
+  color: #1976d2;
+  font-weight: 500;
+}
+
+/* Responsive Adjustments */
+.flex-spacer {
+  flex: 1 1 auto;
+}
+
+@media (max-width: 992px) {
+  .sidenav {
+    width: 240px;
+  }
+  
+  .header_one b {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 768px) {
+  .sidenav {
+    width: 85%;
+    max-width: 300px;
+    transform: translateX(-100%);
+    transition: transform 0.3s ease, width 0.3s ease;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 9999;
+    height: 100%;
+  }
+  
+  .sidenav.mat-drawer-opened {
+    transform: translateX(0);
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+  }
+  
+  .content {
+    padding: 8px;
+  }
+  
+  .header_one b {
+    font-size: 14px;
+  }
+  
+  .session-timer {
+    display: none;
+  }
+  
+  .menu-button {
+    background-color: rgba(25, 118, 210, 0.1);
+  }
+}
+
+@media (max-width: 480px) {
+  .content mat-toolbar {
+    padding: 0 4px;
+    height: auto;
+    min-height: 56px;
+  }
+  
+  .toolbar-container {
+    flex-wrap: wrap;
+  }
+  
+  .header_one {
+    width: calc(100% - 48px);
+    text-align: center;
+    padding: 8px 0;
+  }
+  
+  .header_one b {
+    font-size: 12px;
+  }
+  
+  .menu-button {
+    margin-right: 8px;
+  }
+  
+  section {
+    margin: 8px 0;
+  }
+}
